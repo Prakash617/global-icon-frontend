@@ -1,0 +1,241 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --gi-accent: #fe540e;
+  --gi-accent-hover: #e04708;
+  --gi-navy: #0f172a;
+  --gi-navy-soft: #162244;
+  --gi-surface: #ffffff;
+  --gi-surface-alt: #f8fafc;
+  --gi-text: #0f172a;
+  --gi-muted: #475569;
+  --gi-border: #e2e8f0;
+}
+
+.dark {
+  --gi-surface: #0b1120;
+  --gi-surface-alt: #111827;
+  --gi-text: #f8fafc;
+  --gi-muted: #94a3b8;
+  --gi-border: #1e293b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  background-color: var(--gi-surface);
+  color: var(--gi-text);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-jakarta), var(--font-inter), system-ui, sans-serif;
+}
+
+/* Marquee animation for affiliations */
+@keyframes gi-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.gi-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: gi-marquee 28s linear infinite;
+}
+
+.gi-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Hero Ken Burns & staggered text entrance from original modern.css */
+@keyframes gi-kenburns {
+  0% {
+    transform: scale(1.0);
+  }
+  100% {
+    transform: scale(1.09);
+  }
+}
+
+.gi-kenburns {
+  animation: gi-kenburns 8.5s ease-out forwards;
+}
+
+@keyframes gi-hero-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gi-hero-rise-1 {
+  animation: gi-hero-rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+}
+.gi-hero-rise-2 {
+  animation: gi-hero-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both;
+}
+.gi-hero-rise-3 {
+  animation: gi-hero-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+.gi-hero-rise-4 {
+  animation: gi-hero-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.42s both;
+}
+.gi-hero-rise-5 {
+  animation: gi-hero-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.54s both;
+}
+
+/* Popup modal entrance & slide reveal */
+@keyframes gi-popup-in {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.gi-popup-in {
+  animation: gi-popup-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes gi-slide-reveal {
+  0% {
+    opacity: 0.35;
+    transform: scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.gi-slide-reveal {
+  animation: gi-slide-reveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Scroll reveal utility */
+.gi-reveal {
+  opacity: 0;
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--gi-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.gi-reveal-up {
+  transform: translateY(26px);
+}
+
+.gi-reveal-left {
+  transform: translateX(-28px);
+}
+
+.gi-reveal-right {
+  transform: translateX(28px);
+}
+
+.gi-reveal-scale {
+  transform: scale(0.94);
+}
+
+.gi-reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .gi-kenburns,
+  .gi-hero-rise-1,
+  .gi-hero-rise-2,
+  .gi-hero-rise-3,
+  .gi-hero-rise-4,
+  .gi-hero-rise-5,
+  .gi-popup-in,
+  .gi-slide-reveal,
+  .gi-marquee-track {
+    animation: none !important;
+  }
+  .gi-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Prose styling for rich HTML from Django TinyMCE */
+.gi-prose {
+  line-height: 1.8;
+  color: var(--gi-muted);
+}
+
+.gi-prose h1,
+.gi-prose h2,
+.gi-prose h3,
+.gi-prose h4 {
+  color: var(--gi-text);
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.gi-prose h2 {
+  font-size: 1.5rem;
+}
+
+.gi-prose h3 {
+  font-size: 1.25rem;
+}
+
+.gi-prose p {
+  margin-bottom: 1rem;
+}
+
+.gi-prose ul,
+.gi-prose ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.gi-prose ul {
+  list-style-type: disc;
+}
+
+.gi-prose ol {
+  list-style-type: decimal;
+}
+
+.gi-prose a {
+  color: #fe540e;
+  text-decoration: underline;
+}
+
+.gi-prose img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  margin: 1.25rem 0;
+}
+
+.gi-prose blockquote {
+  border-left: 4px solid #fe540e;
+  padding-left: 1rem;
+  font-style: italic;
+  margin: 1.25rem 0;
+}
