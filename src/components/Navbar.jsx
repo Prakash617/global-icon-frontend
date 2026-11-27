@@ -26,7 +26,7 @@ import {
 } from "lucide-react";
 import { useSite } from "./SiteProvider";
 import SocialIcon from "./SocialIcon";
-import { BROCHURE_URL, MAPS_URL, BACKEND_URL } from "@/lib/api";
+import { BROCHURE_URL, MAPS_URL, ADMIN_LOGIN_URL } from "@/lib/api";
 
 const EXPLORE_LINKS = [
   { href: "/visa-success", label: "Success Stories", icon: Award },
@@ -242,7 +242,7 @@ export default function Navbar() {
                 Contact
               </Link>
               <a
-                href={`${BACKEND_URL}/admin/`}
+                href={ADMIN_LOGIN_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-3 py-2 rounded-lg text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-[#FE540E] transition-colors"

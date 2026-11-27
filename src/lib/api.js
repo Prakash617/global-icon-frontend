@@ -4,6 +4,10 @@ export const API_BASE_URL =
 export const BACKEND_URL =
   process.env.NEXT_PUBLIC_BACKEND_URL || "http://127.0.0.1:8000";
 
+export const ADMIN_LOGIN_URL =
+  process.env.NEXT_PUBLIC_ADMIN_LOGIN_URL ||
+  "https://api.globalicon.edu.np/admin/";
+
 export const BROCHURE_URL =
   "https://drive.google.com/file/d/1aWyUKIifxenD1LvfuCdK5jwGfFJaRZ-n/view?usp=sharing";
 
