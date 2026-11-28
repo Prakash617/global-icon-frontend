@@ -8,6 +8,10 @@ export const ADMIN_LOGIN_URL =
   process.env.NEXT_PUBLIC_ADMIN_LOGIN_URL ||
   "https://api.globalicon.edu.np/admin/";
 
+export const INQUIRY_URL =
+  process.env.NEXT_PUBLIC_INQUIRY_URL ||
+  "https://api.globalicon.edu.np/inquiry/";
+
 export const BROCHURE_URL =
   "https://drive.google.com/file/d/1aWyUKIifxenD1LvfuCdK5jwGfFJaRZ-n/view?usp=sharing";
 

@@ -26,7 +26,7 @@ import {
 } from "lucide-react";
 import { useSite } from "./SiteProvider";
 import SocialIcon from "./SocialIcon";
-import { BROCHURE_URL, MAPS_URL, ADMIN_LOGIN_URL } from "@/lib/api";
+import { BROCHURE_URL, MAPS_URL, ADMIN_LOGIN_URL, INQUIRY_URL } from "@/lib/api";
 
 const EXPLORE_LINKS = [
   { href: "/visa-success", label: "Success Stories", icon: Award },
@@ -242,6 +242,14 @@ export default function Navbar() {
                 Contact
               </Link>
               <a
+                href={INQUIRY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={navLinkClass(false)}
+              >
+                Inquiry
+              </a>
+              <a
                 href={ADMIN_LOGIN_URL}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -343,6 +351,14 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               ))}
+              <a
+                href={INQUIRY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={navLinkClass(false)}
+              >
+                Inquiry
+              </a>
 
               <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 px-3 mt-4 mb-1">
                 Explore & Tools
