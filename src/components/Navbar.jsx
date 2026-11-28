@@ -359,6 +359,14 @@ export default function Navbar() {
               >
                 Inquiry
               </a>
+              <a
+                href={ADMIN_LOGIN_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={navLinkClass(false)}
+              >
+                Login
+              </a>
 
               <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 px-3 mt-4 mb-1">
                 Explore & Tools
