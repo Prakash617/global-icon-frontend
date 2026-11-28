@@ -247,7 +247,7 @@ export default function Navbar() {
                 rel="noopener noreferrer"
                 className="px-3 py-2 rounded-lg text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-[#FE540E] transition-colors"
               >
-                Admin
+                Login
               </a>
 
               <button
