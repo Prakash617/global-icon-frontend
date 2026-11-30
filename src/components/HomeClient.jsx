@@ -103,7 +103,7 @@ export default function HomeClient({ initialData }) {
   return (
     <div>
       {/* 1. Hero Carousel */}
-      <section className="relative h-[440px] sm:h-[520px] md:h-[600px] lg:h-[640px] overflow-hidden bg-[#0F172A]">
+      <section className="relative h-[360px] sm:h-[440px] md:h-[520px] lg:h-[640px] max-h-[60vh] overflow-hidden bg-[#0F172A]">
         <img
           key={`hero-img-${slideIdx}`}
           src={currentSlide.image || "/images/p3.jpeg"}
@@ -121,7 +121,7 @@ export default function HomeClient({ initialData }) {
             <span>Best Consultancy &middot; Est. 2018</span>
           </div>
 
-          <h1 className="gi-hero-rise-2 text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight max-w-4xl">
+          <h1 className="gi-hero-rise-2 text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15] max-w-4xl">
             {currentSlide.title}
           </h1>
 
@@ -132,21 +132,21 @@ export default function HomeClient({ initialData }) {
           <div className="gi-hero-rise-4 mt-7 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/inquiry"
-              className="inline-flex items-center gap-2 bg-[#FE540E] hover:bg-[#e04708] hover:-translate-y-0.5 text-white font-semibold px-6 py-3 rounded-full shadow-lg shadow-orange-600/30 transition-all"
+              className="inline-flex items-center gap-2 bg-[#FE540E] hover:bg-[#e04708] hover:-translate-y-0.5 text-white font-semibold px-4 py-2.5 sm:px-6 sm:py-3 rounded-full shadow-lg shadow-orange-600/30 transition-all"
             >
               <Send className="w-4 h-4" />
               Inquire Now
             </Link>
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 hover:-translate-y-0.5 backdrop-blur-md border border-white/25 text-white font-semibold px-6 py-3 rounded-full transition-all"
+              className="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 hover:-translate-y-0.5 backdrop-blur-md border border-white/25 text-white font-semibold px-4 py-2.5 sm:px-6 sm:py-3 rounded-full transition-all"
             >
               <Compass className="w-4 h-4" />
               Explore Services
             </Link>
             <Link
               href="/visa-success"
-              className="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 hover:-translate-y-0.5 backdrop-blur-md border border-white/25 text-white font-semibold px-6 py-3 rounded-full transition-all"
+              className="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 hover:-translate-y-0.5 backdrop-blur-md border border-white/25 text-white font-semibold px-4 py-2.5 sm:px-6 sm:py-3 rounded-full transition-all"
             >
               <Award className="w-4 h-4 text-amber-400" />
               Visa Success
