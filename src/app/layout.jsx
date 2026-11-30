@@ -37,7 +37,10 @@ export default function RootLayout({ children }) {
       className={`${inter.variable} ${jakarta.variable}`}
       suppressHydrationWarning
     >
-      <body className="min-h-screen flex flex-col bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased">
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+      </head>
+      <body className="min-h-screen flex flex-col bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden">
         <SiteProvider>
           <TopProgressBar />
           <Navbar />

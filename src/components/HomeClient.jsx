@@ -103,7 +103,7 @@ export default function HomeClient({ initialData }) {
   return (
     <div>
       {/* 1. Hero Carousel */}
-      <section className="relative h-[540px] sm:h-[600px] lg:h-[640px] overflow-hidden bg-[#0F172A]">
+      <section className="relative h-[440px] sm:h-[520px] md:h-[600px] lg:h-[640px] overflow-hidden bg-[#0F172A]">
         <img
           key={`hero-img-${slideIdx}`}
           src={currentSlide.image || "/images/p3.jpeg"}
@@ -317,18 +317,18 @@ export default function HomeClient({ initialData }) {
               <img
                 src="/images/p4.jpeg"
                 alt="Global Icon Counseling"
-                className="rounded-2xl h-56 w-full object-cover shadow-md hover:-translate-y-1 transition-transform duration-300"
+                className="rounded-2xl h-48 sm:h-56 w-full object-cover shadow-md hover:-translate-y-1 transition-transform duration-300"
               />
               <img
                 src="/images/p2.jpeg"
                 alt="Global Icon Students"
-                className="rounded-2xl h-56 w-full object-cover shadow-md mt-6 hover:-translate-y-1 transition-transform duration-300"
+                className="rounded-2xl h-48 sm:h-56 w-full object-cover shadow-md hover:-translate-y-1 transition-transform duration-300 mt-6"
               />
               <div className="relative col-span-2">
                 <img
                   src="/images/p3.jpeg"
                   alt="Global Icon Campus"
-                  className="rounded-2xl h-56 w-full object-cover shadow-md hover:-translate-y-1 transition-transform duration-300"
+                  className="rounded-2xl h-48 sm:h-56 w-full object-cover shadow-md hover:-translate-y-1 transition-transform duration-300"
                 />
                 <div className="hidden sm:block absolute -bottom-5 -right-4 w-32 h-32 rounded-2xl overflow-hidden border-4 border-white dark:border-slate-950 shadow-xl bg-white">
                   <img
@@ -636,7 +636,7 @@ export default function HomeClient({ initialData }) {
 
       {/* 9. Fact Counter */}
       <section className="py-16 bg-gradient-to-r from-[#0F172A] via-[#162244] to-[#0F172A] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-4 gap-6">
           {counters.slice(0, 4).map((item, idx) => {
             const Icon = COUNTER_ICONS[idx % COUNTER_ICONS.length];
             return (
